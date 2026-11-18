@@ -1,0 +1,22 @@
+Source: C:\Users\Rhoni\Documents\bridge-inspection-pipeline\Data\bridge_coarse_global_aligned.ply
+Target mesh: C:\Users\Rhoni\Documents\bridge-inspection-pipeline\Data\cesium_ref.ply
+Source points: 271364
+Sampled target points: 200000
+ROI points kept within 0.5 m: 190222
+
+ICP stages:
+  threshold 0.5 m: fitness=0.6853054403925882, rmse=0.21222855332228438
+  threshold 0.25 m: fitness=0.5371753109400118, rmse=0.11381238999495803
+  threshold 0.1 m: fitness=0.3592837803536678, rmse=0.05754957068602902
+  threshold 0.05 m: fitness=0.17739444961502665, rmse=0.0346902026846854
+
+Full cloud metrics:
+  threshold 0.1 m: fitness=0.32314529561769434, rmse=0.05589298504549998
+  threshold 0.2 m: fitness=0.4653454400731121, rmse=0.09304427642678426
+  threshold 0.5 m: fitness=0.7009846552969443, rmse=0.21540165810568548
+  threshold 0.75 m: fitness=0.8096763019413039, rmse=0.30385405545382554
+  threshold 1.0 m: fitness=0.8862745242552439, rmse=0.3859653917694565
+
+ROI metrics:
+  threshold 0.1 m: fitness=0.46098768806972906, rmse=0.05589298504549998
+  threshold 0.5 m: fitness=1.0, rmse=0.21540165810568554

@@ -1,0 +1,52 @@
+data:
+  ply_path: "data/bridge_icp_refined_final_test.ply"
+  cesium_ref_mesh: "data/cesium_ref.ply"
+
+  damage_csv: "outputs/semantic_corrosion_points.csv"
+  corrosion_clustered_csv: "outputs/semantic_corrosion_points.csv"
+  corrosion_regions_csv: "outputs/semantic_corrosion_regions.csv"
+  corrosion_points_geojson: "outputs/semantic_corrosion_points.geojson"
+  corrosion_regions_geojson: "outputs/semantic_corrosion_regions.geojson"
+
+  damage_geojson: "outputs/damage_geo.geojson"
+  output_dir: "outputs"
+
+gps:
+  # blosm import origin (scene lat/lon in bridgecutoutpro.blend).
+  # Local frame: x = east, y = up, z = south (metres).
+  origin_lat: 51.516679763793945
+  origin_lon: -3.247545003890991
+  origin_alt: 19.0
+
+registration:
+  icp_max_distance: 0.5
+  icp_max_iterations: 100
+  # local_xyz is in the ICP bridge frame: CloudCompare picks on the pre-ICP
+  # cropped cloud, moved by outputs/transform_matrix.npy (pre-ICP pick in comment).
+  # true_gps picked in Google Earth 3D view (DMS in comments).
+  validation_points:
+    - name: "South truss end"
+      local_xyz: [-11.600909, 78.103578, 29.79234]  # pre-ICP [-12.089590, 78.220894, 30.966747]
+      true_gps: [51.516405556, -3.247711111, 19.08]  # 51°30'59.06"N 3°14'51.76"W
+    - name: "North truss end"
+      local_xyz: [9.510045, 79.608786, -18.219803]  # pre-ICP [8.958334, 79.089973, -17.088779]
+      true_gps: [51.516847222, -3.247383333, 19.08]  # 51°31'00.65"N 3°14'50.58"W
+
+planning:
+  flight_altitude_normal: 5.0
+  flight_altitude_priority: 3.0
+  grid_step_normal: 0.5
+  grid_step_priority: 0.3
+  severity_threshold_high: 0.6
+  influence_radius_sigma: 1.5
+  drone_speed: 5.0
+
+simulation:
+  airsim_origin_lat: 51.516701
+  airsim_origin_lon: -3.247509
+  airsim_origin_alt: 19.0
+  camera_fov_deg: 84
+  image_width_px: 1920
+  sensor_width_mm: 6.3
+  focal_length_mm: 4.5
+  runs_per_path: 3

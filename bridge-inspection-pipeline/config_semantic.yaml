@@ -1,0 +1,51 @@
+data:
+  ply_path: "Data/semantic_bridge.ply"
+  damage_csv: "Data/semantic_bridge_red_corrosion.csv"
+  cesium_ref_mesh: "C:/Users/Rhoni/Desktop/trial/Cesium.ply"
+  output_dir: "outputs"
+  corrosion_clustered_csv: "outputs/semantic_corrosion_points.csv"
+  corrosion_regions_csv: "outputs/semantic_corrosion_regions.csv"
+  corrosion_points_geojson: "outputs/semantic_corrosion_points.geojson"
+  corrosion_regions_geojson: "outputs/semantic_corrosion_regions.geojson"
+
+gps:
+  # blosm import origin (scene lat/lon in bridgecutoutpro.blend).
+  # Local frame: x = east, y = up, z = south (metres).
+  # Desktop/trial/Cesium.ply is in this same blosm frame.
+  origin_lat: 51.516679763793945
+  origin_lon: -3.247545003890991
+  origin_alt: 19.0
+
+registration:
+  icp_max_distance: 0.5
+  icp_max_iterations: 100
+  transform_path: "outputs/transform_matrix_copy(Semantic).npy"
+  # true_gps picked in Google Earth 3D view (DMS in comments) - still valid.
+  # local_xyz must be re-picked in CloudCompare on Data/semantic_bridge.ply;
+  # the config.yaml picks are in the other ICP frame.
+  validation_points:
+    - name: "South truss end"
+      local_xyz: null
+      true_gps: [51.516405556, -3.247711111, 19.08]  # 51°30'59.06"N 3°14'51.76"W
+    - name: "North truss end"
+      local_xyz: null
+      true_gps: [51.516847222, -3.247383333, 19.08]  # 51°31'00.65"N 3°14'50.58"W
+
+planning:
+  flight_altitude_normal: 5.0
+  flight_altitude_priority: 3.0
+  grid_step_normal: 0.5
+  grid_step_priority: 0.3
+  severity_threshold_high: 0.6
+  influence_radius_sigma: 1.5
+  drone_speed: 5.0
+
+simulation:
+  airsim_origin_lat: 51.516701
+  airsim_origin_lon: -3.247509
+  airsim_origin_alt: 19.0
+  camera_fov_deg: 84
+  image_width_px: 1920
+  sensor_width_mm: 6.3
+  focal_length_mm: 4.5
+  runs_per_path: 3

@@ -1,0 +1,20 @@
+Source: C:\Users\Rhoni\Documents\bridge-inspection-pipeline\Data\02_bridge_manual_aligned.ply
+Target: C:\Users\Rhoni\Documents\bridge-inspection-pipeline\Data\cesium_ref.ply
+Source points: 271364
+Dense target points: 200000
+Downsampled source points: 14560
+Downsampled target points: 10847
+RANSAC fitness: 0.0
+RANSAC RMSE: 0.0
+
+Evaluation metrics:
+  threshold 0.1 m: fitness=0.12454857681932754, rmse=0.05966134588018503
+  threshold 0.5 m: fitness=0.6277361772379535, rmse=0.27986621561266156
+  threshold 0.75 m: fitness=0.7832652820565734, rmse=0.3713226355138219
+  threshold 1.0 m: fitness=0.8752008372518094, rmse=0.4483896112130543
+
+Transformation matrix:
+1 0 0 0
+0 1 0 0
+0 0 1 0
+0 0 0 1

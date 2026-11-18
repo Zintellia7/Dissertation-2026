@@ -1,0 +1,636 @@
+{
+ "type": "FeatureCollection",
+ "name": "semantic_corrosion_regions",
+ "crs": {
+  "type": "name",
+  "properties": {
+   "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+  }
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 12,
+    "defect_type": "corrosion",
+    "number_of_points": 360,
+    "lat": 51.51668576252801,
+    "lon": -3.2474885470368062,
+    "centre_x": 3.91091575688786,
+    "centre_y": 81.43986178504096,
+    "centre_z": -0.6677760218512655,
+    "x_extent": 0.6884081363677979,
+    "y_extent": 0.2508316040039062,
+    "z_extent": 1.3109490014612677,
+    "max_extent": 1.3109490014612677
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.2474885470368062,
+     51.51668576252801
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 10,
+    "defect_type": "corrosion",
+    "number_of_points": 235,
+    "lat": 51.516699271237016,
+    "lon": -3.247477577163159,
+    "centre_x": 4.670827946764358,
+    "centre_y": 81.38420234842503,
+    "centre_z": -2.171558629198277,
+    "x_extent": 0.4725251197814941,
+    "y_extent": 0.2621307373046875,
+    "z_extent": 0.8304821252822876,
+    "max_extent": 0.8304821252822876
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.247477577163159,
+     51.516699271237016
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 3,
+    "defect_type": "corrosion",
+    "number_of_points": 233,
+    "lat": 51.516710827407294,
+    "lon": -3.247508125019623,
+    "centre_x": 2.5546970551617667,
+    "centre_y": 81.33901335753085,
+    "centre_z": -3.457985620130285,
+    "x_extent": 0.5790305137634282,
+    "y_extent": 0.2654495239257812,
+    "z_extent": 0.9246490001678468,
+    "max_extent": 0.9246490001678468
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.247508125019623,
+     51.516710827407294
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 11,
+    "defect_type": "corrosion",
+    "number_of_points": 225,
+    "lat": 51.5166691529671,
+    "lon": -3.2475025901667163,
+    "centre_x": 2.9381109693315293,
+    "centre_y": 81.45783755832248,
+    "centre_z": 1.1811918420261809,
+    "x_extent": 0.3959872722625732,
+    "y_extent": 0.2569503784179687,
+    "z_extent": 0.8580716848373413,
+    "max_extent": 0.8580716848373413
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.2475025901667163,
+     51.5166691529671
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 9,
+    "defect_type": "corrosion",
+    "number_of_points": 186,
+    "lat": 51.51675965079684,
+    "lon": -3.2474276899031382,
+    "centre_x": 8.126650523113948,
+    "centre_y": 80.63568525416876,
+    "centre_z": -8.89298048327046,
+    "x_extent": 0.7582502365112305,
+    "y_extent": 1.59893798828125,
+    "z_extent": 1.5348758697509766,
+    "max_extent": 1.59893798828125
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.2474276899031382,
+     51.51675965079684
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 4,
+    "defect_type": "corrosion",
+    "number_of_points": 106,
+    "lat": 51.516700827297406,
+    "lon": -3.24751678294639,
+    "centre_x": 1.954939546450129,
+    "centre_y": 81.43283210610444,
+    "centre_z": -2.3447784792702158,
+    "x_extent": 0.4906308650970457,
+    "y_extent": 0.2342300415039062,
+    "z_extent": 0.7990845441818237,
+    "max_extent": 0.7990845441818237
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.24751678294639,
+     51.516700827297406
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 2,
+    "defect_type": "corrosion",
+    "number_of_points": 98,
+    "lat": 51.51674454037095,
+    "lon": -3.247480375576184,
+    "centre_x": 4.476974467841947,
+    "centre_y": 81.120169970454,
+    "centre_z": -7.21089556752419,
+    "x_extent": 0.4050149917602539,
+    "y_extent": 0.2438583374023437,
+    "z_extent": 0.634056568145752,
+    "max_extent": 0.634056568145752
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.247480375576184,
+     51.51674454037095
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 5,
+    "defect_type": "corrosion",
+    "number_of_points": 77,
+    "lat": 51.51669109290203,
+    "lon": -3.2475242177667374,
+    "centre_x": 1.439909857588929,
+    "centre_y": 81.41219716257864,
+    "centre_z": -1.2611505427917875,
+    "x_extent": 0.3052922487258911,
+    "y_extent": 0.2274017333984375,
+    "z_extent": 0.5036032199859619,
+    "max_extent": 0.5036032199859619
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.2475242177667374,
+     51.51669109290203
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 8,
+    "defect_type": "corrosion",
+    "number_of_points": 65,
+    "lat": 51.51673810291453,
+    "lon": -3.2474454804248047,
+    "centre_x": 6.894253987532395,
+    "centre_y": 81.0515129676232,
+    "centre_z": -6.494281196594239,
+    "x_extent": 0.3197321891784668,
+    "y_extent": 0.2230911254882812,
+    "z_extent": 0.5765299797058105,
+    "max_extent": 0.5765299797058105
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.2474454804248047,
+     51.51673810291453
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 6,
+    "defect_type": "corrosion",
+    "number_of_points": 55,
+    "lat": 51.51651463035687,
+    "lon": -3.247669754425357,
+    "centre_x": -8.64179978804155,
+    "centre_y": 79.69944541237571,
+    "centre_z": 18.38257012800737,
+    "x_extent": 0.3377962112426758,
+    "y_extent": 0.3616180419921875,
+    "z_extent": 0.7566852569580078,
+    "max_extent": 0.7566852569580078
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.247669754425357,
+     51.51651463035687
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 24,
+    "defect_type": "corrosion",
+    "number_of_points": 27,
+    "lat": 51.5167960791072,
+    "lon": -3.2474134187826533,
+    "centre_x": 9.11524882139983,
+    "centre_y": 80.43047247992621,
+    "centre_z": -12.948161443074545,
+    "x_extent": 0.6459417343139631,
+    "y_extent": 0.2563400268554687,
+    "z_extent": 0.2843227386474609,
+    "max_extent": 0.6459417343139631
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.2474134187826533,
+     51.5167960791072
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 0,
+    "defect_type": "corrosion",
+    "number_of_points": 26,
+    "lat": 51.516853160818876,
+    "lon": -3.247390148442257,
+    "centre_x": 10.727246908041147,
+    "centre_y": 79.49973561213567,
+    "centre_z": -19.30246851994441,
+    "x_extent": 0.3046836853027326,
+    "y_extent": 0.147735595703125,
+    "z_extent": 0.6990871429443395,
+    "max_extent": 0.6990871429443395
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.247390148442257,
+     51.516853160818876
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 21,
+    "defect_type": "corrosion",
+    "number_of_points": 23,
+    "lat": 51.51664282356159,
+    "lon": -3.2475243911251908,
+    "centre_x": 1.4279008585473765,
+    "centre_y": 78.30472564697266,
+    "centre_z": 4.1121678559676464,
+    "x_extent": 0.1140221357345581,
+    "y_extent": 0.4470367431640625,
+    "z_extent": 0.2769374847412109,
+    "max_extent": 0.4470367431640625
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.2475243911251908,
+     51.51664282356159
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 14,
+    "defect_type": "corrosion",
+    "number_of_points": 22,
+    "lat": 51.51659083207919,
+    "lon": -3.247565877111912,
+    "centre_x": -1.4459432742812417,
+    "centre_y": 81.131647976962,
+    "centre_z": 9.89983320236206,
+    "x_extent": 0.1063754558563232,
+    "y_extent": 0.1812667846679687,
+    "z_extent": 0.1990470886230468,
+    "max_extent": 0.1990470886230468
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.247565877111912,
+     51.51659083207919
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 15,
+    "defect_type": "corrosion",
+    "number_of_points": 22,
+    "lat": 51.51672167205091,
+    "lon": -3.2474973817914012,
+    "centre_x": 3.298908916386691,
+    "centre_y": 77.72147126631303,
+    "centre_z": -4.665205825458873,
+    "x_extent": 0.3186714649200439,
+    "y_extent": 0.2800827026367187,
+    "z_extent": 0.259833812713623,
+    "max_extent": 0.3186714649200439
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.2474973817914012,
+     51.51672167205091
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 23,
+    "defect_type": "corrosion",
+    "number_of_points": 17,
+    "lat": 51.51656509907172,
+    "lon": -3.247588341693218,
+    "centre_x": -3.002124295515173,
+    "centre_y": 80.12732292624081,
+    "centre_z": 12.764418489792767,
+    "x_extent": 0.1269953250885009,
+    "y_extent": 0.3814773559570312,
+    "z_extent": 0.2643384933471679,
+    "max_extent": 0.3814773559570312
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.247588341693218,
+     51.51656509907172
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 13,
+    "defect_type": "corrosion",
+    "number_of_points": 17,
+    "lat": 51.516636813667404,
+    "lon": -3.247529701937664,
+    "centre_x": 1.0600068183506235,
+    "centre_y": 81.3832348094267,
+    "centre_z": 4.78118621601778,
+    "x_extent": 0.2665382623672484,
+    "y_extent": 0.2346115112304687,
+    "z_extent": 0.3806419372558594,
+    "max_extent": 0.3806419372558594
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.247529701937664,
+     51.516636813667404
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 7,
+    "defect_type": "corrosion",
+    "number_of_points": 17,
+    "lat": 51.51650976540405,
+    "lon": -3.2476731922489965,
+    "centre_x": -8.879946933073157,
+    "centre_y": 79.73822470272289,
+    "centre_z": 18.92413419835708,
+    "x_extent": 0.1547603607177734,
+    "y_extent": 0.1111907958984375,
+    "z_extent": 0.1352386474609339,
+    "max_extent": 0.1547603607177734
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.2476731922489965,
+     51.51650976540405
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 1,
+    "defect_type": "corrosion",
+    "number_of_points": 15,
+    "lat": 51.51684013472269,
+    "lon": -3.2474017399289616,
+    "centre_x": 9.924273935953776,
+    "centre_y": 79.81837361653646,
+    "centre_z": -17.852410125732423,
+    "x_extent": 0.2119979858398437,
+    "y_extent": 0.3008956909179687,
+    "z_extent": 0.3604354858398437,
+    "max_extent": 0.3604354858398437
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.2474017399289616,
+     51.51684013472269
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 16,
+    "defect_type": "corrosion",
+    "number_of_points": 14,
+    "lat": 51.51672844095093,
+    "lon": -3.247493742226223,
+    "centre_x": 3.551031231880188,
+    "centre_y": 79.323974609375,
+    "centre_z": -5.418716328484671,
+    "x_extent": 0.0803227424621582,
+    "y_extent": 0.2198562622070312,
+    "z_extent": 0.1365704536437988,
+    "max_extent": 0.2198562622070312
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.247493742226223,
+     51.51672844095093
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 18,
+    "defect_type": "corrosion",
+    "number_of_points": 10,
+    "lat": 51.516525520069095,
+    "lon": -3.247661630784633,
+    "centre_x": -8.079053688049317,
+    "centre_y": 76.09305343627929,
+    "centre_z": 17.17033290863037,
+    "x_extent": 0.2255058288574218,
+    "y_extent": 0.2786178588867187,
+    "z_extent": 0.2793197631835937,
+    "max_extent": 0.2793197631835937
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.247661630784633,
+     51.516525520069095
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 25,
+    "defect_type": "corrosion",
+    "number_of_points": 10,
+    "lat": 51.516747754509424,
+    "lon": -3.247457869046928,
+    "centre_x": 6.036061334609985,
+    "centre_y": 81.04088439941407,
+    "centre_z": -7.568691825866699,
+    "x_extent": 0.086771011352539,
+    "y_extent": 0.110382080078125,
+    "z_extent": 0.1548213958740234,
+    "max_extent": 0.1548213958740234
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.247457869046928,
+     51.516747754509424
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 22,
+    "defect_type": "corrosion",
+    "number_of_points": 7,
+    "lat": 51.516582438575355,
+    "lon": -3.247573474040911,
+    "centre_x": -1.9722026586532595,
+    "centre_y": 77.53333827427456,
+    "centre_z": 10.834193774632045,
+    "x_extent": 0.0242472887039186,
+    "y_extent": 0.1290969848632812,
+    "z_extent": 0.0967903137207049,
+    "max_extent": 0.1290969848632812
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.247573474040911,
+     51.516582438575355
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 17,
+    "defect_type": "corrosion",
+    "number_of_points": 5,
+    "lat": 51.516652386824454,
+    "lon": -3.24755565344881,
+    "centre_x": -0.7377230644226074,
+    "centre_y": 78.77085571289062,
+    "centre_z": 3.0475903034210203,
+    "x_extent": 0.0391823649406433,
+    "y_extent": 0.0462799072265625,
+    "z_extent": 0.0264668464660644,
+    "max_extent": 0.0462799072265625
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.24755565344881,
+     51.516652386824454
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 19,
+    "defect_type": "corrosion",
+    "number_of_points": 5,
+    "lat": 51.51668175185379,
+    "lon": -3.2474940358856306,
+    "centre_x": 3.530688667297363,
+    "centre_y": 77.75055541992188,
+    "centre_z": -0.2213098093867301,
+    "x_extent": 0.1101801395416255,
+    "y_extent": 0.0987319946289062,
+    "z_extent": 0.1976630464196205,
+    "max_extent": 0.1976630464196205
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.2474940358856306,
+     51.51668175185379
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "cluster_id": 20,
+    "defect_type": "corrosion",
+    "number_of_points": 5,
+    "lat": 51.51664662504475,
+    "lon": -3.2475250692216107,
+    "centre_x": 1.380927324295044,
+    "centre_y": 77.5659164428711,
+    "centre_z": 3.68898868560791,
+    "x_extent": 0.064202070236206,
+    "y_extent": 0.1732406616210937,
+    "z_extent": 0.1135435104370117,
+    "max_extent": 0.1732406616210937
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -3.2475250692216107,
+     51.51664662504475
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+Method,Path length (m),Flight time (min),High-risk coverage (%),Weighted score (1/m),Mean GSD (cm/px)
+baseline,4053.0,13.51,100.0,0.039164,0.3646
+weighted,4086.715,13.622,100.0,0.038841,0.3262
+priority,51.462,0.172,100.0,0.939727,0.2187

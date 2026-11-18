@@ -1,0 +1,29 @@
+{
+  "baseline": {
+    "path_length_m": 4053.0,
+    "flight_time_min": 13.51,
+    "high_priority_coverage_pct": 100.0,
+    "weighted_score_per_m": 0.039164,
+    "mean_gsd_at_damage_cm_px": 0.3646,
+    "damage_sites_sampled": 16,
+    "damage_sites_total": 26
+  },
+  "weighted": {
+    "path_length_m": 4086.715,
+    "flight_time_min": 13.622,
+    "high_priority_coverage_pct": 100.0,
+    "weighted_score_per_m": 0.038841,
+    "mean_gsd_at_damage_cm_px": 0.3262,
+    "damage_sites_sampled": 19,
+    "damage_sites_total": 26
+  },
+  "priority": {
+    "path_length_m": 51.462,
+    "flight_time_min": 0.172,
+    "high_priority_coverage_pct": 100.0,
+    "weighted_score_per_m": 0.939727,
+    "mean_gsd_at_damage_cm_px": 0.2187,
+    "damage_sites_sampled": 2,
+    "damage_sites_total": 26
+  }
+}
